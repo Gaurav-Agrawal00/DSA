@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Gaurav-Agrawal00/DSA/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gaurav-Agrawal00/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
