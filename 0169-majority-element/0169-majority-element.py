@@ -1,14 +1,22 @@
 class Solution:
-    def majorityElement(self, nums: List[int]) -> int:
-        val = nums[0]
+    def majorityElement(self, nums: list[int]) -> int:
+        el = nums[0]
         cnt = 0
-        for num in nums :
-            if num == val :
+        for num in nums:
+            if cnt == 0:
+                el = num
+            if el == num :
                 cnt += 1
-            else:
+            else :
                 cnt -= 1
-
-            if cnt <= 0 :
-                val = num
-                cnt = 1
-        return val
+        
+        cnt1 = 0
+        for num in nums :
+            if num == el :
+                cnt1 += 1
+        
+        if cnt1 > len(nums) // 2 :
+            return el 
+        else:
+            return None
+            
